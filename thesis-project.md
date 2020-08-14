@@ -37,6 +37,7 @@
 
 # Mockup
 https://precursorapp.com/document/Untitled-17592209504210
+[![Precursor](https://precursorapp.com/document/Untitled-17592209504210.svg?auth-token=)](https://precursorapp.com/document/Untitled-17592209504210)
 
 # Ressources
 ## Frontend
