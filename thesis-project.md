@@ -41,23 +41,23 @@ https://precursorapp.com/document/Untitled-17592209504210
 
 # Ressources
 ## Frontend
-https://tailwindcomponents.com/
-https://github.com/aniftyco/awesome-tailwindcss
-https://react-query.tanstack.com/docs/overview
-https://www.youtube.com/watch?v=Q4KbKFibrYA
+- [Tailwind CSS Components](https://tailwindcomponents.com/)
+- [Awesome Tailwind CSS](https://github.com/aniftyco/awesome-tailwindcss)
+- [React Query](https://react-query.tanstack.com/docs/overview)
+- [Video on React Query](https://www.youtube.com/watch?v=Q4KbKFibrYA)
 
 ## Backend
-https://developer.okta.com/blog/2018/11/15/node-express-typescript
-https://medium.com/@tomanagle/strongly-typed-models-with-mongoose-and-typescript-7bc2f7197722
-don't use, but look at it as inspiration:
-https://github.com/seanpmaxwell/express-generator-typescript
+- [node express typescript](https://developer.okta.com/blog/2018/11/15/node-express-typescript)
+- [Mongoose w/ Typescript](https://medium.com/@tomanagle/strongly-typed-models-with-mongoose-and-typescript-7bc2f7197722)
+- don't use, but look at it as inspiration: [express generator typescript](https://github.com/seanpmaxwell/express-generator-typescript)
 
 ## Map
-https://openrouteservice.org/services/
-https://github.com/GIScience/openrouteservice-js
+- [openrouteservice API](https://openrouteservice.org/services/) / [openrouteservice JS repo](https://github.com/GIScience/openrouteservice-js)
+- [leafletJS](https://leafletjs.com)
+- [Map Tile Provider List](https://wiki.openstreetmap.org/wiki/Tile_servers)
 
 ## Typescript
-https://github.com/typescript-cheatsheets/react-typescript-cheatsheet
+- [Cheatsheet](https://github.com/typescript-cheatsheets/react-typescript-cheatsheet)
 
 
 
