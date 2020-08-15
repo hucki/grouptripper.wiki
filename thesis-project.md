@@ -49,6 +49,8 @@ https://www.youtube.com/watch?v=Q4KbKFibrYA
 ## Backend
 https://developer.okta.com/blog/2018/11/15/node-express-typescript
 https://medium.com/@tomanagle/strongly-typed-models-with-mongoose-and-typescript-7bc2f7197722
+don't use, but look at it as inspiration:
+https://github.com/seanpmaxwell/express-generator-typescript
 
 ## Map
 https://openrouteservice.org/services/
