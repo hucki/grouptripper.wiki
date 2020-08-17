@@ -43,6 +43,7 @@ https://precursorapp.com/document/Untitled-17592209504210
 ## Frontend
 - [Tailwind CSS Components](https://tailwindcomponents.com/)
 - [Awesome Tailwind CSS](https://github.com/aniftyco/awesome-tailwindcss)
+- [Tailwind CSS Library](https://www.creative-tim.com/learning-lab/tailwind-starter-kit/documentation/react/alers)
 - [React Query](https://react-query.tanstack.com/docs/overview)
 - [Video on React Query](https://www.youtube.com/watch?v=Q4KbKFibrYA)
 
