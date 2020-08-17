@@ -2,11 +2,12 @@
 - [x] create react app include typescript
 
 ## Planning Features
-- [ ] create a trip
+- [x] create a trip
 - [ ] add/invite other user as travellers and other planners
-- [ ] add waypoints and routes (Start + end time, duration)
+- [x] add waypoints 
+- [ ] and routes (Start + end time, duration)
 - [ ] add sleeping locations (Hotels)
-- [ ] publish finish travel plan with key informations
+- [x] publish finish travel plan with key informations
 - [ ] share anyn. links to iterenary
 
 ## Itinerary Features
