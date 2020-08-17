@@ -55,6 +55,7 @@ https://precursorapp.com/document/Untitled-17592209504210
 - [openrouteservice API](https://openrouteservice.org/services/) / [openrouteservice JS repo](https://github.com/GIScience/openrouteservice-js)
 - [leafletJS](https://leafletjs.com)
 - [Map Tile Provider List](https://wiki.openstreetmap.org/wiki/Tile_servers)
+- [GeoJSON Playground](http://geojson.io)
 
 ## Typescript
 - [Cheatsheet](https://github.com/typescript-cheatsheets/react-typescript-cheatsheet)
