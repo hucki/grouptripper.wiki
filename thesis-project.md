@@ -60,6 +60,7 @@ https://precursorapp.com/document/Untitled-17592209504210
 - [GeoJSON Playground](http://geojson.io)
 - [Map interaction (getting points by clicking) React, Leaflet, Typescript](https://dev.to/axelledrouge/how-to-create-the-base-of-a-map-with-reactjs-leaflet-and-typescript-268m)
 - [Map Icons](https://github.com/mapshakers/leaflet-mapkey-icon)
+- [GeoCode calculations](https://github.com/manuelbieh/geolib)
 
 ## Typescript
 - [Cheatsheet](https://github.com/typescript-cheatsheets/react-typescript-cheatsheet)
