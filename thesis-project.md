@@ -58,6 +58,7 @@ https://precursorapp.com/document/Untitled-17592209504210
 - [leafletJS](https://leafletjs.com)
 - [Map Tile Provider List](https://wiki.openstreetmap.org/wiki/Tile_servers)
 - [GeoJSON Playground](http://geojson.io)
+- [Map interaction (getting points by clicking) React, Leaflet, Typescript](https://dev.to/axelledrouge/how-to-create-the-base-of-a-map-with-reactjs-leaflet-and-typescript-268m)
 
 ## Typescript
 - [Cheatsheet](https://github.com/typescript-cheatsheets/react-typescript-cheatsheet)
